@@ -1,14 +1,14 @@
 {
-  "source_url": "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt",
   "behavior": "domain",
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "AGPL-3.0",
-  "source_sha256": "353e7f1244fe816019036274f13762ecaf25c29b3f4a01ab952fc3f1281626d3",
+  "source_sha256": "8baeaa965e91b8109f013da0e986aaa2c4b774ae73fd4e7bd0c0cc312de6d47d",
   "source_entries": 160,
   "source_bytes": 4787,
-  "artifact_sha256": "589743c9abc55c1a328262190bddaba63154dcbf1fde85f3a54b6ea939fe672b",
-  "artifact_bytes": 1589,
+  "artifact_sha256": "c4764c0af9fa01f46156695b0fee81e584d823e154cb303d140a731f02d93392",
+  "artifact_bytes": 1587,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-08-26T20:12:23Z"
+  "generated_at": "2026-12-01T02:36:22Z",
+  "source_url": "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt"
 }

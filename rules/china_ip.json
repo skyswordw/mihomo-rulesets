@@ -3,13 +3,13 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "NOASSERTION",
-  "source_sha256": "2eda142cb1109eacdc1a912c1ef8e4a9424a9b0a789cbe7c0ace928cb3c4c110",
-  "source_entries": 22058,
-  "source_bytes": 350012,
-  "artifact_sha256": "cebf00130266b7710ee514ea850d8fcabf7766c6d021523d8bbb041f798af79b",
-  "artifact_bytes": 16997,
+  "source_sha256": "46f66f539711ba626e2fcb0896dccd2fd06cbb332001bdc501a5c74545b25fb7",
+  "source_entries": 22039,
+  "source_bytes": 349710,
+  "artifact_sha256": "f9b1368ef80d534874ee24b71eee1324dcc34ea771a0aeb941e6063f71b8dc6c",
+  "artifact_bytes": 16946,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-11-30T08:42:13Z",
+  "generated_at": "2026-12-02T03:02:46Z",
   "source_urls": [
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
@@ -18,30 +18,30 @@
   "sources": [
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
-      "source_sha256": "2e68fde31f83f104c106b8a9ade446ef0fa378ba16ac2ff39b96a8809a160f89",
-      "source_entries": 1311,
-      "source_bytes": 20506,
+      "source_sha256": "54f4f5907ef8c6368d22c093e8ca8408e6dc5e7b728756de401372de3dacf69b",
+      "source_entries": 1301,
+      "source_bytes": 20350,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
-      "source_sha256": "4a7aa6bf5de9673b8c21af657e0c1cfeb35db40880ba1c60d5b378edda40f5e5",
-      "source_entries": 19110,
-      "source_bytes": 304343,
+      "source_sha256": "2b2e942c2419363b996386679aea775ebb6194d00060e88dd077ee0d69f79505",
+      "source_entries": 19099,
+      "source_bytes": 304171,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://ruleset.skk.moe/Clash/ip/china_ip.txt",
-      "source_sha256": "0d20b879ee72331231b40a43558cf987035f5f77c98eebf878e116c43cd07d5c",
-      "source_entries": 3888,
-      "source_bytes": 60911,
+      "source_sha256": "38b1181fcdbbae2f9c9adff7408d672580c08915fdd9ce7e16f9fa96a480b5d4",
+      "source_entries": 3878,
+      "source_bytes": 60749,
       "source_license": "CC-BY-SA-2.0"
     }
   ],
   "coverage": {
     "previous_ipv4_addresses": 282454272,
-    "current_ipv4_addresses": 282454272,
-    "added_ipv4_addresses": 0,
-    "removed_ipv4_addresses": 0
+    "current_ipv4_addresses": 282447104,
+    "added_ipv4_addresses": 4096,
+    "removed_ipv4_addresses": 11264
   }
 }

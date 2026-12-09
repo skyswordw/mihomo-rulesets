@@ -3,13 +3,13 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "NOASSERTION",
-  "source_sha256": "2941c329aa00a693c80502f4baf9885d5215b7eb2c160ae2db05f61f9de90bfc",
-  "source_entries": 22113,
-  "source_bytes": 350923,
-  "artifact_sha256": "6caa6d25dfa6cbc026ca0f3034afb1d56b522d90267bc86aeed40be362bee0b0",
-  "artifact_bytes": 16931,
+  "source_sha256": "d7dbe8f9efb40622544f843638eb7d0fc4d3aca112495b5c72f441b90203d4ae",
+  "source_entries": 22114,
+  "source_bytes": 350942,
+  "artifact_sha256": "1e8df3d1ec25267142d6d537a382c08d0648cfd5dcc7ba8756ca7be69a45531e",
+  "artifact_bytes": 16914,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-12-08T18:46:54Z",
+  "generated_at": "2026-12-09T11:41:48Z",
   "source_urls": [
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
@@ -18,30 +18,30 @@
   "sources": [
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
-      "source_sha256": "d1f6bacb47361ef9f4ed12f4c2395127b295c56140b57b6fc202a779dd82266c",
+      "source_sha256": "729f7bf1b5cfce756347ef03ba54707ac3654a8fa0af6276b57729b1b11ea359",
       "source_entries": 1310,
       "source_bytes": 20492,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
-      "source_sha256": "d29c308f732769257c5bc090362216446f99af15bc3341e3888f9b7b75ded517",
-      "source_entries": 19176,
-      "source_bytes": 305432,
+      "source_sha256": "a5e057acf5976ba9ebb9b1286aa172deadfa5f6cc236920ba9ae6e083f8624f2",
+      "source_entries": 19178,
+      "source_bytes": 305467,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://ruleset.skk.moe/Clash/ip/china_ip.txt",
-      "source_sha256": "99894f13fe19b70c7be620c64ffadf21cf0d081b41f7f4544ce77e92a0f59dc0",
-      "source_entries": 3878,
-      "source_bytes": 60748,
+      "source_sha256": "cfcf8bffa85e1b428b74c99ded55584eadb96df0c40793a62ca96aa7ebfd641c",
+      "source_entries": 3875,
+      "source_bytes": 60701,
       "source_license": "CC-BY-SA-2.0"
     }
   ],
   "coverage": {
     "previous_ipv4_addresses": 282454272,
-    "current_ipv4_addresses": 282454272,
-    "added_ipv4_addresses": 0,
-    "removed_ipv4_addresses": 0
+    "current_ipv4_addresses": 282450432,
+    "added_ipv4_addresses": 768,
+    "removed_ipv4_addresses": 4608
   }
 }

@@ -3,13 +3,13 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "NOASSERTION",
-  "source_sha256": "671ba85b23c3464183f5acc3589c55594078469135156cbf1b433d4bafa635c2",
-  "source_entries": 22067,
-  "source_bytes": 350165,
-  "artifact_sha256": "3857c0fe1186b297597abe545d31fbec4ad6d904b83715829ad445abfabf8141",
-  "artifact_bytes": 16748,
+  "source_sha256": "48a1cfb5dccc99a05c4b845cf77fd9a963a8478a7d9f01256a3e839bc5bd41e0",
+  "source_entries": 22066,
+  "source_bytes": 350149,
+  "artifact_sha256": "39c8184be75c080a8e836fceb5a2835e6cf0db40b27e94218e26701aec3715aa",
+  "artifact_bytes": 16737,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-12-18T22:11:24Z",
+  "generated_at": "2026-12-19T21:29:20Z",
   "source_urls": [
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
@@ -18,16 +18,16 @@
   "sources": [
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
-      "source_sha256": "eb33ca941d346276f1e852a8e1b401188422a86b4a042aecf38948c4d36024a9",
+      "source_sha256": "f94c0953b33100ec34ee3d0d01e1dac169c5673fa927e58ea7e5be12945cd27f",
       "source_entries": 1309,
       "source_bytes": 20476,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
-      "source_sha256": "947bedc302d4c1a750c3c8bec8cbc63908da166bee6e3c323e07b857c842819d",
-      "source_entries": 19139,
-      "source_bytes": 304808,
+      "source_sha256": "8303f121257b1a8acbcdc12c334c515835e43ba1fe0056243c4989b42ce5d8b5",
+      "source_entries": 19138,
+      "source_bytes": 304792,
       "source_license": "NOASSERTION"
     },
     {

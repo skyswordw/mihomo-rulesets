@@ -3,13 +3,13 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "NOASSERTION",
-  "source_sha256": "cb0bf5cf9f9cf0f4b2a60a25dee785994c65588b03f423ab309f58816aeca62c",
-  "source_entries": 22096,
-  "source_bytes": 350628,
-  "artifact_sha256": "c71ba09f4cf2cc75d0ce9bd7a5aff187167f2dc162eefeed3330f1669922ad60",
-  "artifact_bytes": 16763,
+  "source_sha256": "5c720bacd84732f84bae4c1c773f48cb932c97fc20ca559133a1d91ff3242dcd",
+  "source_entries": 22068,
+  "source_bytes": 350186,
+  "artifact_sha256": "a7750c56fd4354979be115497840bec7b72538ef58980f5ffe30d4aee322299d",
+  "artifact_bytes": 16775,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-12-22T23:18:59Z",
+  "generated_at": "2026-12-23T23:14:59Z",
   "source_urls": [
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
     "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
@@ -18,16 +18,16 @@
   "sources": [
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/refs/heads/main/cn_as4134_as56040_ipv4.txt",
-      "source_sha256": "9f7082330426a4a17f0a61a56491f8aec7743229b938f3c1ae970d2c10219062",
-      "source_entries": 1337,
-      "source_bytes": 20917,
+      "source_sha256": "d79b0e0c1dc10d791b90377720478160f389d03cef63f59e1d3edce95e0e6b95",
+      "source_entries": 1305,
+      "source_bytes": 20411,
       "source_license": "NOASSERTION"
     },
     {
       "source_url": "https://raw.githubusercontent.com/teishahbc/bgp-cn-ip/main/cn_other_asns_ipv4.txt",
-      "source_sha256": "82c3e0c86504904de739fc619d3ed92ae7c3942d20f8c1d1634cab5369d7363c",
-      "source_entries": 19166,
-      "source_bytes": 305236,
+      "source_sha256": "d6157319c4975549a7883ab9e3ff75a6ed2905b6c26fb7a129a16a83036734c6",
+      "source_entries": 19131,
+      "source_bytes": 304682,
       "source_license": "NOASSERTION"
     },
     {
@@ -39,9 +39,9 @@
     }
   ],
   "coverage": {
-    "previous_ipv4_addresses": 282325248,
-    "current_ipv4_addresses": 282327296,
-    "added_ipv4_addresses": 2048,
-    "removed_ipv4_addresses": 0
+    "previous_ipv4_addresses": 282327296,
+    "current_ipv4_addresses": 282326016,
+    "added_ipv4_addresses": 0,
+    "removed_ipv4_addresses": 1280
   }
 }

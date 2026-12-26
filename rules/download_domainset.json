@@ -3,12 +3,12 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "AGPL-3.0",
-  "source_sha256": "a67a03ec94e8efd25e8bbfd4d133192f639a852a4a7c24c20f91b95ffb8ec8d3",
-  "source_entries": 1971,
-  "source_bytes": 46231,
-  "artifact_sha256": "f2584f4d5a100aa7ec91478c33b2e682b3507835874fff820a557d8308248154",
-  "artifact_bytes": 19560,
+  "source_sha256": "b9ec992c11702d7fff12fb48878f1443526f6c077fc5f7bb741c5f295f23903f",
+  "source_entries": 1970,
+  "source_bytes": 46212,
+  "artifact_sha256": "4266c3a6211e1df61aad33186cee105ca9a51ea4191cbc7a531bee8941b1ca12",
+  "artifact_bytes": 19623,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-12-17T22:15:21Z",
+  "generated_at": "2026-12-26T22:03:56Z",
   "source_url": "https://ruleset.skk.moe/Clash/domainset/download.txt"
 }

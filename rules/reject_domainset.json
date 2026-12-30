@@ -3,12 +3,12 @@
   "input_format": "text",
   "output_format": "mrs",
   "source_license": "AGPL-3.0",
-  "source_sha256": "7ebf527f724ed38c4b9c4776f07aead38de6e9f80f4701412f08770cbba180e7",
-  "source_entries": 156333,
-  "source_bytes": 3669746,
-  "artifact_sha256": "0fc781f1e9461ef666b61c3dc34e50618ad27746c0879660f78eec62d878df77",
-  "artifact_bytes": 1580548,
+  "source_sha256": "16f3735856c3ff70b7ddab85bd824868c58bbb692d4bc31276cdd84806f1a3e3",
+  "source_entries": 156574,
+  "source_bytes": 3674752,
+  "artifact_sha256": "ee1c3ed92b308e1031fca98f18484df73a0373725473f88d98959a17feaf9ed5",
+  "artifact_bytes": 1582430,
   "mihomo_version": "Mihomo Meta v1.19.27 linux amd64 with go1.26.4 Sat Jun  6 07:45:21 UTC 2026",
-  "generated_at": "2026-12-30T06:50:03Z",
+  "generated_at": "2026-12-30T19:43:39Z",
   "source_url": "https://ruleset.skk.moe/Clash/domainset/reject.txt"
 }
